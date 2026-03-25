@@ -1,0 +1,26 @@
+# Gradle build directories
+/.gradle/
+/build/
+/out/
+
+# Compiled Java classes and archives
+*.class
+*.jar
+*.war
+
+# Ensure Gradle wrapper is NOT ignored
+!gradle/wrapper/gradle-wrapper.jar
+!gradlew
+!gradlew.bat
+
+# IDE configuration files
+/.idea/
+*.iml
+*.iws
+/.vscode/
+
+# macOS system files
+.DS_Store
+
+# Application logs
+*.log
